@@ -1,0 +1,39 @@
+{
+  "github": {
+    "username": "RenMunetsuna",
+    "projects": [
+      {
+        "name": "BNE Dashboard",
+        "repo": "Studio-Details/bne-dashboard",
+        "filter": "assigned",
+        "includeUnassigned": false
+      },
+      {
+        "name": "Datacore",
+        "repo": "livero-dev/datacore",
+        "filter": "all",
+        "includeUnassigned": true
+      }
+    ]
+  },
+  "backlog": {
+    "space": "xpoint-1",
+    "apiKey": "YOUR_BACKLOG_API_KEY",
+    "userId": 1415198,
+    "projects": [
+      {
+        "name": "BNE CDP",
+        "projectId": 735665,
+        "projectKey": "BNE_CDP",
+        "filter": "all",
+        "activeStatuses": [1, 2, 3, 371812, 371813]
+      }
+    ]
+  },
+  "output": {
+    "spreadsheetId": "1wp0UKWhgQCVo4MvHO_WKOiNr4I6BAI7CuD-VpgvSA68",
+    "sheetName": "Schedule"
+  },
+  "previousSpreadsheetId": "1YyOzHWcR2pCcLnLh8rixAhTKhvW_kE0_smmWwUXFOcs",
+  "manualTasksSheet": "手動タスク"
+}
